@@ -1,0 +1,1 @@
+AI agents: thousands of dollars in compute to autonomously discover the task was 'reply to this email'.
